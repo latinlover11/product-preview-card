@@ -1,0 +1,136 @@
+/* Mobile styles (default) */
+#item-container {
+  display: flex;
+  flex-direction: column;
+}
+
+#image-container {
+  overflow: hidden;
+  border-radius: 10px 10px 0 0;
+}
+
+#product-image {
+  width: 100%;
+}
+
+/* Desktop styles */
+@media (min-width: 376px) {
+  #main-container {
+    width: 1200px;
+    height: 450px;
+    margin-top: 5em;
+    display: flex;
+  }
+
+  #item-container {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+  }
+
+  #image-container {
+    width: 50%;
+    height: 100%;
+    border-radius: 10px 0 0 10px;
+  }
+
+  #image-container picture,
+  #image-container img {
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  #text-container {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2em;
+  }
+}
+
+body {
+  background-color: hsl(30, 38%, 92%);
+}
+
+#main-container {
+  margin-top: 5em;
+  width: 355px;
+  background-color: white;
+  padding-bottom: 2em;
+  border-radius: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#item-container {
+  width: 375px;
+}
+
+h3 {
+  color: hsl(228, 12%, 48%);
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+h1 {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+}
+
+p {
+  color: hsl(228, 12%, 48%);
+  font-family: "Montserrat", sans-serif;
+  font-weight: 550;
+  line-height: 1.5em;
+}
+
+#original-price {
+  color: hsl(158, 36%, 37%);
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+  font-size: 2em;
+}
+
+#current-price {
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+  font-size: 1em;
+  font-weight: 500;
+}
+
+#price-container {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+}
+
+#text-container {
+  padding-left: 1.5em;
+  padding-right: 1.5em;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  border: none;
+  width: 100%;
+  border-radius: 10px;
+  padding: 1em;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+}
